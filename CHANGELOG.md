@@ -5,6 +5,14 @@ All notable changes to `filament-quick-add-select` will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.2](https://github.com/cocosmos/filament-quick-add-select/compare/v1.3.1...v1.3.2) (2026-12-30)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([0217b46](https://github.com/cocosmos/filament-quick-add-select/commit/0217b462b68d70d57b65d81d3603788b488eca81))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([b4b3af3](https://github.com/cocosmos/filament-quick-add-select/commit/b4b3af384a82e22f480d0509d310daf9e4dd9aec))
+
 ## [1.3.1](https://github.com/cocosmos/filament-quick-add-select/compare/v1.3.0...v1.3.1) (2026-08-08)
 
 
